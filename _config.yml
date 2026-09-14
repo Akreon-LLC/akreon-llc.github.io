@@ -5,7 +5,7 @@ title: Akreon
 url: "https://akreon.ai"
 baseurl:
 organization_logo: /images/akreon-logo.png
-description: Akreon studies and builds decision systems under uncertainty.
+description: Akreon develops mathematical optimization, control, estimation, and high-performance software for complex systems operating under uncertainty and constraints.
 author:
   name: David Akre
   email: hello@akreon.ai

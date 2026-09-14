@@ -3,7 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.meta_title %}
+    <title>{{ page.meta_title | escape }}</title>
+    {% seo title=false %}
+    {% else %}
     {% seo %}
+    {% endif %}
     {% assign twitter_description = page.description | default: site.description %}
     <meta name="twitter:description" content="{{ twitter_description | escape }}">
     {% if page.robots %}
@@ -41,7 +46,7 @@
         <div class="container footer-grid">
           <div class="footer-intro">
             <img class="footer-logo" src="{{ site.baseurl }}/images/akreon-logo.svg" alt="Akreon">
-            <p>Decision systems under uncertainty.</p>
+            <p>Optimization technology for complex decisions.</p>
           </div>
           {% for column in site.data.footer %}
             <div class="footer-column">
@@ -55,7 +60,7 @@
           {% endfor %}
         </div>
         <div class="container footer-bottom">
-          <p>&copy; {{ site.time | date: '%Y' }} Akreon. A public technical lab and consulting practice founded by David Akre.</p>
+          <p>&copy; {{ site.time | date: '%Y' }} Akreon. Founded by David Akre.</p>
         </div>
       </footer>
     </div>

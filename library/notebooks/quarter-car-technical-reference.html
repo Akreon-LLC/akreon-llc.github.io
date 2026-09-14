@@ -3,7 +3,20 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>quarter_car_wheel</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Quarter-Car H∞ Control | Akreon</title>
+<meta name="description" content="A worked technical reference on active-suspension modeling, robust control, observer design, frequency shaping, and mixed-sensitivity synthesis."/>
+<link rel="canonical" href="https://akreon.ai/library/notebooks/quarter-car-technical-reference.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Akreon"/>
+<meta property="og:title" content="Quarter-Car H∞ Control | Akreon"/>
+<meta property="og:description" content="A worked technical reference on active-suspension modeling, robust control, observer design, frequency shaping, and mixed-sensitivity synthesis."/>
+<meta property="og:url" content="https://akreon.ai/library/notebooks/quarter-car-technical-reference.html"/>
+<meta property="og:image" content="https://akreon.ai/images/akreon-logo.png"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Quarter-Car H∞ Control | Akreon"/>
+<meta name="twitter:description" content="A worked technical reference on active-suspension modeling, robust control, observer design, frequency shaping, and mixed-sensitivity synthesis."/>
+<meta name="twitter:image" content="https://akreon.ai/images/akreon-logo.png"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -11072,8 +11085,8 @@ $$</p>
 u=C_K\xi+D_Ky,\qquad D_K=0.
 $$</p>
 <p>$\hat z$ contains the observer dynamics, while $x_S$, $x_T$, and $x_{KS}$ retain the frequency-dependent memory required by the mixed-sensitivity gain. Note that this setup is the regulator specialization $r_{\mathrm{ref}}=0$.</p>
-<h4 id="Physical-Plant-+-Compensator">Physical Plant + Compensator<a class="anchor-link" href="#Physical-Plant-+-Compensator">¶</a></h4><p>The closed-loop analysis uses the same interconnection derived in the <a href="#part-5-plant-and-compensator-realization">Part 5 plant-and-compensator realization</a>, with the mixed-sensitivity matrices $(A_K,B_K,C_K,D_K)$ substituted for the Part 5 compensator. Thus $x_{cl}=[z^{\mathsf T},\xi^{\mathsf T}]^{\mathsf T}$ and the external inputs remain the physical road and sensor noise, $d=[r,n^{\mathsf T}]^{\mathsf T}$.</p>
-<p>Relative to the <a href="#mixed-sensitivity-signals-and-systems-diagram">mixed-sensitivity signals-and-systems diagram</a>, this post synthesis analysis reconnects the physical quarter car plant: road disturbance enters through $B_wr$, sensor noise enters the compensator through $y+n$.</p>
+<h4 id="Physical-Plant-+-Compensator">Physical Plant + Compensator<a class="anchor-link" href="#Physical-Plant-+-Compensator">¶</a></h4><p>The closed-loop analysis uses the same interconnection derived in the <a href="#Part-5-Plant-and-Compensator-Realization">Part 5 plant-and-compensator realization</a>, with the mixed-sensitivity matrices $(A_K,B_K,C_K,D_K)$ substituted for the Part 5 compensator. Thus $x_{cl}=[z^{\mathsf T},\xi^{\mathsf T}]^{\mathsf T}$ and the external inputs remain the physical road and sensor noise, $d=[r,n^{\mathsf T}]^{\mathsf T}$.</p>
+<p>Relative to the <a href="#Mixed-Sensitivity-Signals-and-Systems-Diagram">mixed-sensitivity signals-and-systems diagram</a>, this post synthesis analysis reconnects the physical quarter car plant: road disturbance enters through $B_wr$, sensor noise enters the compensator through $y+n$.</p>
 </div>
 </div>
 </div>

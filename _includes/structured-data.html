@@ -8,7 +8,13 @@
   "url": {{ site.url | jsonify }},
   "logo": {{ "/images/akreon-logo.png" | absolute_url | jsonify }},
   "description": {{ site.description | jsonify }},
-  "sameAs": {{ site.social.links | jsonify }}
+  "sameAs": {{ site.social.links | jsonify }},
+  "founder": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "jobTitle": "Founder & Principal Engineer",
+    "url": {{ "/about/" | absolute_url | jsonify }}
+  }
 }
 </script>
 {% elsif page.schema_type == "CollectionPage" %}
