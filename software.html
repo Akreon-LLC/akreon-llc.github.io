@@ -1,0 +1,16 @@
+---
+layout: default
+title: Software
+sitemap: false
+robots: noindex, follow
+---
+{% assign destination = 'https://github.com/Akreon-LLC' %}
+<main class="site-main">
+  <div class="page-shell">
+    <div class="container reading-width">
+      <h1 class="page-title">Software</h1>
+      <p><a href="{{ destination }}">Akreon on GitHub <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</main>
+<script>window.location.replace({{ destination | jsonify }});</script>

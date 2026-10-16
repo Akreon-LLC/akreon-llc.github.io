@@ -1,29 +1,52 @@
-# Akreon Website
+# Akreon
 
-Static Jekyll site for Akreon's company website hosted on github.
+Akreon is an independent open-source research and education project focused on optimization and computational methods for complex systems. Maintained by David Akre, it connects mathematical theory, numerical methods, working software, and engineering education.
+
+This repository contains the static Jekyll website at [akreon.ai](https://akreon.ai). Research software repositories are available through [Akreon on GitHub](https://github.com/Akreon-LLC).
 
 ## Structure
 
-- `index.html`: homepage
-- `platform.html`: technical infrastructure page kept for URL continuity
-- `library.html`: technical library hub
+- `index.html`: project introduction and technical themes
+- `library.html`: tutorials, notebooks, notes, and publication stream
+- `library/`: technical articles, reference examples, and rendered notebooks
 - `_posts/YYYY-MM-DD-title.md`: timestamped Library entries
-- `_drafts/library-entry-template.md`: front matter template for internal or external Library entries
-- `docs.html`: developer reference landing page
-- `about.html`: company thesis and founder background
-- `contact.html`: contact page
+- `_drafts/library-entry-template.md`: template for internal or external entries
+- `platform.html`, `software.html`, `docs.html`: legacy URLs forwarding to Home or GitHub
+- `about.html`: project purpose, maintainer background, and independence statement
+- `contact.html`: technical correspondence and educational feedback
+- `_data/`: navigation and footer links
+- `_config.yml`, `_includes/structured-data.html`: site metadata and structured data
 - `_sass/site.scss`: primary visual system
 
 ## Develop
+
+Install Ruby and Bundler compatible with `Gemfile.lock`, then run:
 
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
 
-## Content patterns
+To validate a change with a static build:
 
-- Position Akreon as a founder-led optimization technology company with a common research/software foundation for multiple applications and selective technical engagements
-- Keep visible top-level navigation limited to Home, Library, About, and Contact
-- Keep public notes, videos, notebooks, external references, and papers in the timestamped Library stream
-- Use `external_url` in post front matter when a Library entry should link to YouTube, Substack, arXiv, or another external artifact
+```bash
+bundle exec jekyll build
+```
+
+Generated output is written to ignored `_site/`. Edit source pages rather than generated output. Check navigation, internal links, page metadata, and responsive layout after changing public pages.
+
+## Content and contributions
+
+Keep optimization central. Explain mathematical assumptions, numerical methods, implementation decisions, reproducibility, and limitations. Distinguish experimental work from validated capabilities; describe maturity using evidence from the relevant repository.
+
+Use Home, Library, About, and GitHub as the main navigation. Home explains the research mission and open-source model; About introduces Akreon and its maintainer. Code and live software documentation belong on GitHub. Keep research notes, videos, notebooks, external references, and papers in the Library. Use `external_url` in post front matter for an external artifact.
+
+Corrections, clearer derivations, reproducibility reports, and improvements to examples are welcome through repository issues and pull requests. For software reports, include versions, dependencies, a minimal example, and expected and observed behavior. Link software-specific build instructions, benchmarks, architecture, references, and contribution guidance from the relevant software repository rather than assuming this website supplies them.
+
+## Independence
+
+Akreon is an independent open-source research and educational project. Views, software, and materials published here are maintained in a personal capacity and do not represent or imply endorsement by any employer or other organization.
+
+## License and notices
+
+The existing [MIT license](LICENSE) and its CloudCannon copyright notice are unchanged. Rendered technical notebooks contain their own copyright and usage notices, including “No license is granted except as permitted by law or written agreement.” Review the scope of those notices and the repository license before treating notebook material as openly licensed. This positioning update does not relicense any material. Software repositories have their own license terms.

@@ -4,11 +4,13 @@
       link: /
     - name: Library
       link: /library/
-- title: Company
+    - name: GitHub
+      link: https://github.com/Akreon-LLC
+- title: Project
   links:
     - name: About
       link: /about/
-    - name: Contact
+    - name: Technical correspondence
       link: /contact/
     - name: Email
       link: mailto:hello@akreon.ai

@@ -1,30 +1,16 @@
 ---
-title: Developer Documentation
-description: Minimal Akreon documentation landing page for technical references, notes, examples, and optimization and control software.
+layout: default
+title: Software Documentation
 sitemap: false
 robots: noindex, follow
-body_class: page-standard
 ---
-<div class="page-shell">
-  <div class="container reading-width">
-    <h1 class="eyebrow">DOCS</h1>
-    <p class="page-title">Technical reference landing page.</p>
-    <p class="page-lead">A small entry point for future references, notes, examples, and optimization and control software. Public documentation will be linked here as it matures.</p>
-
-    <div class="mini-grid">
-      <article class="mini-card">
-        <h2>Models and constraints</h2>
-        <p>References for model structure, objectives, constraints, uncertainty, and timing requirements.</p>
-      </article>
-      <article class="mini-card">
-        <h2>Numerical methods</h2>
-        <p>Notes on optimization, control, estimation, simulation, validation, and implementation-aware numerical software.</p>
-      </article>
-      <article class="mini-card">
-        <h2>Library Hub</h2>
-        <p>Examples, notebooks, papers, and technical explainers live in the Library.</p>
-        <p class="section-link"><a href="{{ site.baseurl }}/library/">View Library</a></p>
-      </article>
+{% assign destination = 'https://github.com/Akreon-LLC' %}
+<main class="site-main">
+  <div class="page-shell">
+    <div class="container reading-width">
+      <h1 class="page-title">Software Documentation</h1>
+      <p><a href="{{ destination }}">Code and software documentation on GitHub <span aria-hidden="true">→</span></a></p>
     </div>
   </div>
-</div>
+</main>
+<script>window.location.replace({{ destination | jsonify }});</script>

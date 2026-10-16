@@ -1,49 +1,16 @@
 ---
-title: Technical Infrastructure
-description: Akreon technical infrastructure for optimization technology, constrained optimization, control, estimation, simulation, and implementation-aware numerical software.
-body_class: page-standard
+layout: default
+title: Research
+sitemap: false
+robots: noindex, follow
 ---
-<div class="page-shell">
-  <div class="container reading-width">
-    <h1 class="eyebrow">Technical Infrastructure</h1>
-    <p class="page-title">Infrastructure for optimization technology.</p>
-    <p class="page-lead">Akreon develops a common body of research, numerical software, and technical infrastructure for applications in constrained, uncertain environments.</p>
-
-    <div class="prose">
-      <p>Akreon develops software and methods that connect models, measurements, objectives, and constraints to repeatable actions. The work is grounded in optimization, control, estimation, simulation, and implementation-aware numerical software.</p>
+{% assign destination = '/' | relative_url %}
+<main class="site-main">
+  <div class="page-shell">
+    <div class="container reading-width">
+      <h1 class="page-title">Research</h1>
+      <p><a href="{{ destination }}">Akreon home <span aria-hidden="true">→</span></a></p>
     </div>
-
-    <section class="inline-section">
-      <h2>Technical scope</h2>
-      <p class="founder-note">Representative areas of infrastructure and method development.</p>
-      <div class="io-grid">
-        <article class="mini-card">
-          <h3>Problem structure</h3>
-          <ul class="compact-list">
-            <li>Models and measurements</li>
-            <li>Objectives and tradeoffs</li>
-            <li>Constraints and operating limits</li>
-            <li>Uncertainty and timing requirements</li>
-          </ul>
-        </article>
-        <article class="mini-card">
-          <h3>Decision layers</h3>
-          <ul class="compact-list">
-            <li>Feedback control and estimation</li>
-            <li>Safety filters and constrained updates</li>
-            <li>Trajectory optimization and MPC</li>
-            <li>Planning, allocation, and higher-level policies</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="inline-section cta-panel">
-      <h2>For current public material, start with the Library.</h2>
-      <div class="section-actions">
-        <a class="button button-primary" href="{{ site.baseurl }}/library/">View Library</a>
-        <a class="button button-secondary" href="{{ site.baseurl }}/contact/">Contact</a>
-      </div>
-    </section>
   </div>
-</div>
+</main>
+<script>window.location.replace({{ destination | jsonify }});</script>

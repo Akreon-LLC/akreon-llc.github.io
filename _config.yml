@@ -5,14 +5,14 @@ title: Akreon
 url: "https://akreon.ai"
 baseurl:
 organization_logo: /images/akreon-logo.png
-description: Akreon develops mathematical optimization, control, estimation, and high-performance software for complex systems operating under uncertainty and constraints.
+description: Akreon is an independent open-source research and education project focused on optimization and computational methods for complex systems.
 author:
   name: David Akre
   email: hello@akreon.ai
 social:
   name: Akreon
   links:
-    - https://www.linkedin.com/company/akreon-ai/
+    - https://github.com/Akreon-LLC
 
 # -----
 # Build

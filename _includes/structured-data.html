@@ -3,16 +3,15 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "WebSite",
   "name": "Akreon",
   "url": {{ site.url | jsonify }},
-  "logo": {{ "/images/akreon-logo.png" | absolute_url | jsonify }},
   "description": {{ site.description | jsonify }},
   "sameAs": {{ site.social.links | jsonify }},
-  "founder": {
+  "about": ["Mathematical optimization", "Controls", "Estimation", "Dynamics", "Numerical methods"],
+  "maintainer": {
     "@type": "Person",
     "name": {{ site.author.name | jsonify }},
-    "jobTitle": "Founder & Principal Engineer",
     "url": {{ "/about/" | absolute_url | jsonify }}
   }
 }
@@ -52,13 +51,9 @@
   "dateModified": {{ page.date_modified | default: page.date_published | date_to_xmlschema | jsonify }},
   "image": {{ page.image | absolute_url | jsonify }},
   "publisher": {
-    "@type": "Organization",
-    "name": "Akreon",
-    "url": {{ site.url | jsonify }},
-    "logo": {
-      "@type": "ImageObject",
-      "url": {{ site.organization_logo | absolute_url | jsonify }}
-    }
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ "/about/" | absolute_url | jsonify }}
   }
 }
 </script>
