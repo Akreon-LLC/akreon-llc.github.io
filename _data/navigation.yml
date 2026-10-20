@@ -1,8 +1,8 @@
-- name: Home
-  link: /
-- name: Library
+- name: Software
+  link: /software/
+- name: Research
   link: /library/
 - name: About
   link: /about/
-- name: GitHub
+- name: GitHub ↗
   link: https://github.com/Akreon-LLC

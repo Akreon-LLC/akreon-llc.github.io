@@ -11,7 +11,10 @@ This repository contains the static Jekyll website at [akreon.ai](https://akreon
 - `library/`: technical articles, reference examples, and rendered notebooks
 - `_posts/YYYY-MM-DD-title.md`: timestamped Library entries
 - `_drafts/library-entry-template.md`: template for internal or external entries
-- `platform.html`, `software.html`, `docs.html`: legacy URLs forwarding to Home or GitHub
+- `software.html`: canonical `/software/` overview, support boundaries, consumer example, and architecture
+- `_data/software.yml`, `_includes/software-card.html`: shared library metadata and presentation
+- `_includes/ecosystem.html`: software dependencies and separate conceptual workflow
+- `platform.html`, `docs.html`: legacy URLs forwarding to Home or GitHub
 - `about.html`: project purpose, maintainer background, and independence statement
 - `contact.html`: technical correspondence and educational feedback
 - `_data/`: navigation and footer links
@@ -39,7 +42,7 @@ Generated output is written to ignored `_site/`. Edit source pages rather than g
 
 Keep optimization central. Explain mathematical assumptions, numerical methods, implementation decisions, reproducibility, and limitations. Distinguish experimental work from validated capabilities; describe maturity using evidence from the relevant repository.
 
-Use Home, Library, About, and GitHub as the main navigation. Home explains the research mission and open-source model; About introduces Akreon and its maintainer. Code and live software documentation belong on GitHub. Keep research notes, videos, notebooks, external references, and papers in the Library. Use `external_url` in post front matter for an external artifact.
+Use Software, Research (`/library/`), About, and GitHub as the main navigation. Home explains the research mission and open-source software; About introduces Akreon and its maintainer. Code and live software documentation belong on GitHub. Keep research notes, videos, notebooks, external references, and papers in the Library. Use `external_url` in post front matter for an external artifact.
 
 Corrections, clearer derivations, reproducibility reports, and improvements to examples are welcome through repository issues and pull requests. For software reports, include versions, dependencies, a minimal example, and expected and observed behavior. Link software-specific build instructions, benchmarks, architecture, references, and contribution guidance from the relevant software repository rather than assuming this website supplies them.
 

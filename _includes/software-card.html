@@ -1,0 +1,17 @@
+{% assign library = include.library %}
+{% assign repo = 'https://github.com/Akreon-LLC/' | append: library.name %}
+<article class="software-card{% if library.id == 'convex' %} software-featured{% endif %}" id="{{ library.id }}">
+  <div class="software-heading"><p class="entry-meta">{{ library.role }}</p><span class="release-label">{{ library.status }}</span></div>
+  <h3>{{ library.name }}</h3>
+  <p>{{ library.description }}</p>
+  {% if library.id == 'convex' %}<ol class="method-pipeline" aria-label="Convex compilation and solve pipeline"><li>DCP frontend</li><li>Conic canonicalization</li><li>Primal-dual IPM</li></ol>{% endif %}
+  {% if include.detailed %}
+  <p>{{ library.capabilities }}</p>
+  <p class="support-note"><strong>Support boundary.</strong> {{ library.boundary }} <a href="{{ repo }}/blob/main/docs/ROADMAP.md">Support and roadmap ↗</a></p>
+  {% endif %}
+  <div class="software-links">
+    {% if library.docs %}<a href="{{ library.docs }}" aria-label="{{ library.name }} documentation">Documentation ↗</a>{% endif %}
+    <a href="{{ repo }}" aria-label="{{ library.name }} on GitHub">GitHub ↗</a>
+    <a href="{{ repo }}/tree/main/{{ library.examples }}" aria-label="{{ library.name }} examples">Examples ↗</a>
+  </div>
+</article>

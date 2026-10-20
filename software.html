@@ -1,16 +1,29 @@
 ---
-layout: default
-title: Software
-sitemap: false
-robots: noindex, follow
+title: Open-Source Numerical Software
+description: Explore Akreon Convex, Linalg, Control, and Dynamics—open-source C++ numerical libraries, documentation, examples, and support boundaries.
+body_class: research-site
+schema_type: CollectionPage
+permalink: /software/
 ---
-{% assign destination = 'https://github.com/Akreon-LLC' %}
-<main class="site-main">
-  <div class="page-shell">
-    <div class="container reading-width">
-      <h1 class="page-title">Software</h1>
-      <p><a href="{{ destination }}">Akreon on GitHub <span aria-hidden="true">→</span></a></p>
-    </div>
-  </div>
-</main>
-<script>window.location.replace({{ destination | jsonify }});</script>
+<div class="page-shell"><div class="container">
+  <header class="section-heading"><p class="eyebrow">Software</p><h1 class="software-title">A numerical ecosystem,<br>from models to methods.</h1><p class="page-lead">Open-source C++ libraries connecting convex optimization, numerical linear algebra, control, estimation, and dynamics. Convex is the optimization core; Linalg supplies the shared numerical foundation.</p></header>
+  <section aria-labelledby="libraries"><h2 id="libraries" class="visually-hidden">Libraries and support</h2><div class="software-grid">{% for library in site.data.software %}{% include software-card.html library=library detailed=true %}{% endfor %}</div></section>
+  <section class="content-section" aria-labelledby="convex-example"><div class="section-heading"><p class="eyebrow">A model, made executable</p><h2 id="convex-example">From DCP to a numerical solution.</h2><p>DCP frontend → Conic canonicalization → Primal-dual interior-point solver</p><p>The Convex consumer example minimizes x₀ + 2x₁ subject to x₀ ≥ 1, x₁ ≥ 2, and x₀ + x₁ ≤ 6. Its analytical optimum is x = [1, 2], with objective value 5.</p></div>
+  <figure class="code-example"><figcaption>C++ · excerpt from examples/consumer/main.cpp</figcaption><pre tabindex="0" aria-label="Convex consumer model source code"><code>// Minimize x0 + 2*x1 subject to x0 &gt;= 1, x1 &gt;= 2, x0 + x1 &lt;= 6.
+// The unique optimum is x = [1, 2], with objective value 5.
+using Space = linalg::Matrix&lt;double, 1, 2&gt;;
+constexpr auto x = convex::Variable&lt;convex::VarMeta&lt;Space&gt;&gt;();
+constexpr auto A =
+    linalg::Matrix&lt;double, 3, 2&gt;{linalg::Vector&lt;double, 2&gt;{-1.0, 0.0},
+                                 linalg::Vector&lt;double, 2&gt;{0.0, -1.0},
+                                 linalg::Vector&lt;double, 2&gt;{1.0, 1.0}};
+constexpr auto b = linalg::Vector&lt;double, 3&gt;{-1.0, -2.0, 6.0};
+constexpr auto constraints = convex::Polyhedron(A, b, x);
+constexpr auto cost =
+    convex::WeightedSum&lt;Space&gt;()(linalg::Vector&lt;double, 2&gt;{1.0, 2.0}, x);
+constexpr auto problem =
+    convex::make_problem(x).in_set(constraints).minimize(cost);</code></pre></figure>
+  <p class="section-copy">The model is canonicalized at compile time. The full example constructs <code>convex::PrimalDualIPM solver(problem)</code> at runtime, checks solver status and numerical events, then verifies feasibility and the solution against a tolerance.</p><a class="text-link section-link" href="https://github.com/Akreon-LLC/akreon-convex/tree/main/examples/consumer">Full consumer example and CMake project ↗</a></section>
+  <section class="content-section" aria-labelledby="architecture"><div class="section-heading"><p class="eyebrow">Architecture</p><h2 id="architecture">One numerical foundation.</h2></div>{% include ecosystem.html %}</section>
+  <section class="content-section" aria-labelledby="getting-started"><div class="section-heading"><p class="eyebrow">Getting started</p><h2 id="getting-started">Start with a reproducible example.</h2></div><ol class="getting-started"><li>Choose a library above and review its documentation, compiler requirements, and support roadmap. The v0.1.0 libraries are early versions; check the repository for current compatibility and numerical limitations.</li><li>Follow its repository build instructions, then build the supplied consumer example using its CMake project. Use the repository’s dependency versions and test configuration.</li><li>For control experiments, explore the <a href="https://github.com/Akreon-LLC/akreon-control/tree/main/examples/mpc">MPC</a>, <a href="https://github.com/Akreon-LLC/akreon-control/tree/main/examples/mhe">MHE</a>, and <a href="https://github.com/Akreon-LLC/akreon-control/tree/main/examples/clf_cbf_qp">CLF-CBF-QP</a> examples. Optional <a href="https://github.com/Akreon-LLC/akreon-control/tree/main/bindings/python">Python bindings</a> connect the implementation to research notebooks.</li><li>Compare assumptions, solver diagnostics, and numerical results before adapting a model. Report reproducibility issues or propose improvements in the relevant GitHub repository.</li></ol><a class="text-link section-link" href="{{ '/library/' | relative_url }}">Explore the accompanying research →</a></section>
+</div></div>

@@ -1,0 +1,19 @@
+<div class="ecosystem-grid">
+  <figure class="architecture-panel">
+    <figcaption>Software dependencies <span>Arrows point to a dependency.</span></figcaption>
+    <svg viewBox="0 0 480 280" role="img" aria-labelledby="dependency-title dependency-desc">
+      <title id="dependency-title">Akreon library dependencies</title>
+      <desc id="dependency-desc">Control depends on Convex and Linalg. Convex depends on Linalg. Dynamics depends on Linalg.</desc>
+      <defs><marker id="dependency-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="currentColor"/></marker></defs>
+      <g class="dependency-edges" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#dependency-arrow)"><path d="M125 65 V112"/><path d="M125 162 V215"/><path d="M195 40 H240 V240 H195"/><path d="M365 65 V240 H195"/></g>
+      <g class="dependency-nodes"><rect x="35" y="15" width="160" height="50" rx="6"/><rect x="35" y="112" width="160" height="50" rx="6"/><rect x="35" y="215" width="160" height="50" rx="6"/><rect x="285" y="15" width="160" height="50" rx="6"/></g>
+      <g class="dependency-labels" text-anchor="middle"><text x="115" y="46">akreon-control</text><text x="115" y="143">akreon-convex</text><text x="115" y="246">akreon-linalg</text><text x="365" y="46">akreon-dynamics</text></g>
+    </svg>
+  </figure>
+  <div class="architecture-panel">
+    <h3>From models to evaluation</h3><p class="diagram-note">Conceptual workflow · not dependency edges</p>
+    <ol class="conceptual-flow"><li>Mathematical Models</li><li>Objectives &amp; Constraints</li><li>Convex Optimization</li><li>Controller / Estimator Design</li><li>Simulation &amp; Evaluation</li></ol>
+  </div>
+</div>
+<p class="section-copy">Optimization is the central thread connecting the Akreon libraries. Models describe system behavior. Objectives and constraints define what is possible and desirable. Numerical optimization determines solutions. Feedback and estimation connect those solutions to evolving systems and imperfect measurements.</p>
+<div class="software-links"><a href="https://github.com/Akreon-LLC/akreon-convex/blob/main/docs/ARCHITECTURE.md">Convex architecture ↗</a><a href="https://github.com/Akreon-LLC/akreon-control/blob/main/docs/ARCHITECTURE.md">Control architecture ↗</a></div>

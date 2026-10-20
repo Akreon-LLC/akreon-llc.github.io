@@ -5,7 +5,7 @@ title: Akreon
 url: "https://akreon.ai"
 baseurl:
 organization_logo: /images/akreon-logo.png
-description: Akreon is an independent open-source research and education project focused on optimization and computational methods for complex systems.
+description: Open-source C++ libraries and research in convex optimization, numerical linear algebra, optimal control, state estimation, and dynamical systems.
 author:
   name: David Akre
   email: hello@akreon.ai

@@ -1,66 +1,25 @@
 ---
-title: Open Research and Software
-meta_title: Akreon | Open Research and Software for Optimization
-description: Akreon is an independent open-source research and education project focused on optimization and computational methods for complex systems.
+title: Open-Source Optimization Research & Software
+meta_title: Akreon — Open-Source Optimization Research & Software
+description: Open-source C++ libraries and research in convex optimization, numerical linear algebra, optimal control, state estimation, and dynamical systems.
 layout: default
-body_class: home
+body_class: home research-site
 ---
-<main class="site-main">
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <h1 class="hero-title">Akreon</h1>
-        <h2 class="hero-subtitle">Open research and software.</h2>
-        <p class="hero-subheadline">Optimization, controls, estimation, and complex systems. Connecting mathematical theory, numerical methods, working software, and engineering education.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="{{ site.baseurl }}/library/">Read the Library</a>
-          <a class="button button-secondary" href="https://github.com/Akreon-LLC">View on GitHub</a>
-        </div>
-      </div>
-      <aside class="hero-panel" aria-label="Akreon positioning">
-        <img class="hero-logo" src="{{ site.baseurl }}/images/akreon-wordmark.svg" alt="Akreon">
-        <p class="hero-panel-copy">Akreon is an independent open-source research and education project focused on optimization and computational methods for complex systems.</p>
-        <div class="hero-points">
-          <span>Models, state estimates, and data</span>
-          <span>Objectives, constraints, and uncertainty</span>
-          <span>Optimization and feedback control</span>
-          <span>Actions, allocations, plans, and recommendations</span>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container reading-width">
-      <h2>From mathematics to working software</h2>
-      <p>Optimization is the central thread: making objectives, constraints, and uncertainty explicit, then studying how numerical methods behave in a working system. The research spans convex optimization, optimal and model predictive control, estimation, dynamics, and deterministic numerical computing.</p>
-      <p>The aim is to build useful open technical infrastructure and explain the mathematics behind it. Experiments and reference applications connect theory to implementation, with assumptions, numerical behavior, and limitations made visible.</p>
-    </div>
-  </section>
-
-  <section class="section section-muted">
-    <div class="container">
-      <div class="section-intro">
-        <h2 class="eyebrow">Research, shared openly</h2>
-        <p class="section-summary">Maintained by David Akre in a personal capacity, Akreon brings together open-source engineering and technical education. Community use, reproducibility reports, and contributions help the work develop.</p>
-      </div>
-      <div class="card-grid card-grid-three">
-        <article class="card">
-          <h3>Learn the methods</h3>
-          <p>The Library connects derivations to worked examples through technical notes, tutorials, notebooks, and videos.</p>
-          <a class="text-link" href="{{ site.baseurl }}/library/">Read the Library <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="card">
-          <h3>Explore the code</h3>
-          <p>Source code and current software documentation live on GitHub, alongside build instructions, examples, issues, and contribution discussions.</p>
-          <a class="text-link" href="https://github.com/Akreon-LLC">View on GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="card">
-          <h3>About Akreon</h3>
-          <p>The project grows out of an interest in optimization, dynamical systems, and translating mathematical ideas into useful software.</p>
-          <a class="text-link" href="{{ site.baseurl }}/about/">About the project and maintainer <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-    </div>
-  </section>
+<main class="site-main" id="main-content">
+  <section class="hero research-hero"><div class="container">
+    <p class="eyebrow">Open-source research &amp; software</p>
+    <h1 class="hero-title">Optimization research,<br>made executable.</h1>
+    <p class="hero-subheadline">Open-source numerical software for optimization, control, estimation, and dynamical systems.</p>
+    <p class="hero-context">Akreon connects mathematical modeling, numerical methods, and working implementations—exploring how constrained systems can be understood, optimized, and controlled.</p>
+    <div class="hero-actions"><a class="button button-primary" href="{{ '/software/' | relative_url }}">Explore the software →</a><a class="button button-secondary" href="{{ '/library/' | relative_url }}">Read the research →</a></div>
+    <a class="text-link section-link" href="https://github.com/Akreon-LLC">Akreon on GitHub ↗</a>
+  </div></section>
+  <section class="section"><div class="container">
+    <div class="section-heading"><p class="eyebrow">01 / Open-source software</p><h2>Four libraries. A shared foundation.</h2><p>Numerical methods with source code, examples, and explicit support boundaries.</p></div>
+    <div class="software-grid">{% for library in site.data.software %}{% include software-card.html library=library %}{% endfor %}</div>
+    <a class="text-link section-link" href="{{ '/software/' | relative_url }}">Explore capabilities and getting started →</a>
+  </div></section>
+  <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">02 / The numerical ecosystem</p><h2>Connected by optimization.</h2></div>{% include ecosystem.html %}</div></section>
+  <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">03 / Research &amp; engineering education</p><h2>Theory → Derivation → Implementation</h2><p>Mathematical derivations and numerical examples, with working code to explore.</p></div>{% include research-showcase.html %}<a class="text-link section-link" href="{{ '/library/' | relative_url }}">Explore research and tutorials →</a></div></section>
+  <section class="section"><div class="container"><div class="open-development"><p class="eyebrow">04 / Open development</p><h2>Study. Reproduce. Extend.</h2><p>Akreon develops open-source numerical software to make mathematical methods easier to study, reproduce, extend, and apply.</p><p>Repositories include source code, tests, documentation, development history, and support boundaries. Researchers and engineers are welcome to explore the implementations, reproduce results, report issues, and contribute improvements.</p><p>The four numerical libraries are licensed under Apache License 2.0. See each repository for license terms and contribution guidance.</p><a class="text-link" href="https://github.com/Akreon-LLC">Explore open development on GitHub ↗</a></div></div></section>
 </main>

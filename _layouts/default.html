@@ -30,6 +30,7 @@
     </script>
   </head>
   <body class="{{ page.body_class }}">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-shell">
       <header class="site-header">
         <div class="container header-inner">
@@ -68,10 +69,18 @@
       const navToggle = document.getElementById("open-nav");
       if (navToggle) {
         navToggle.onclick = function () {
-          document.body.classList.toggle("nav-open");
+          const expanded = document.body.classList.toggle("nav-open");
+          navToggle.setAttribute("aria-expanded", String(expanded));
           return false;
         };
       }
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && navToggle && document.body.classList.contains("nav-open")) {
+          document.body.classList.remove("nav-open");
+          navToggle.setAttribute("aria-expanded", "false");
+          navToggle.focus();
+        }
+      });
     </script>
   </body>
 </html>
