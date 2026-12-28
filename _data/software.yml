@@ -2,28 +2,29 @@
   name: akreon-convex
   role: Flagship numerical optimization framework
   description: A unified disciplined convex programming frontend, conic canonicalization framework, and primal-dual interior-point solver.
-  status: v0.1.0
+  status: v0.2.1
   capabilities: LP, SOCP, and SDP solve paths; convex QP and QCQP through available conic reformulations.
   boundary: Exponential and power cones have partial modeling and canonicalization; end-to-end solver support is in progress. Mixed-integer solving is not implemented.
-  docs: https://akreon-llc.github.io/akreon-convex/
+  docs: https://akreon.ai/akreon-convex/
   examples: examples/consumer
 - id: linalg
   name: akreon-linalg
   role: Fixed-size, constexpr-friendly numerical linear algebra
   description: Matrices, mathematical spaces, affine transformations, factorizations, and spectral methods for modern C++ systems.
-  status: v0.1.0
+  status: v0.3.0
   capabilities: Fixed-size dense matrices and vectors, mathematical spaces, factorizations, and spectral methods on host CPUs.
   boundary: Sparse algorithms, CUDA device execution, and FPGA/HLS synthesis are not supported.
-  docs: https://akreon-llc.github.io/akreon-linalg/
+  docs: https://akreon.ai/akreon-linalg/
+  benchmarks: https://akreon.ai/akreon-linalg/benchmarks/
   examples: examples/consumer
 - id: control
   name: akreon-control
   role: Optimization-based control and estimation
   description: State-space modeling, optimal and robust controller synthesis, observer design, and executable MPC, MHE, and CLF-CBF-QP examples.
-  status: v0.1.0
+  status: v0.2.2
   capabilities: State-space models, ZOH discretization, H2/H-infinity feedback and observers, polytopic formulations, optional Python bindings, and research notebooks.
   boundary: MPC, MHE, and CLF-CBF-QP are concrete examples; general horizon assembly, constrained estimation, and barrier synthesis remain planned work.
-  docs: https://akreon-llc.github.io/akreon-control/
+  docs: https://akreon.ai/akreon-control/
   examples: examples
 - id: dynamics
   name: akreon-dynamics
